@@ -1,1 +1,3 @@
 mirage_crackle.ogg: made from "McDonnell Douglas F/A-18 Hornet Air Show, Kuopio, Finland" by hhoffren, freesound.org/s/395419 (CC0, free for any use)
+
+m53_*.ogg: recorded from the War Thunder sound mod in "Audio from WT" (events engine05_m53_p2, vibration_jet_cockpit_open, IWSM_G_force, plane_sonic_boom). Original sounds: Gaijin Entertainment and the author of the mod.
